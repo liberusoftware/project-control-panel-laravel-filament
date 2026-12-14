@@ -663,6 +663,14 @@
     "source_tree": "815c2bf51f11c64bd0a5168025b2c9bdf5df2795",
     "version": "1.0.2"
   },
+  "liberusoftware/module-control-panel-containers-filament": {
+    "path": "modules/control-panel-containers-filament",
+    "reference": "0c31d3817ba86c2edd07d630196378d3821a21ba",
+    "repository": "https://github.com/liberusoftware/module-control-panel-containers-filament",
+    "source_signature": "c4ea5e6f08ea66270524327cf511a5295f6581b35697446ce5c9200af58a142f",
+    "source_tree": "fabd0456fbec947c3cba9ac1682d19d9cb5273d0",
+    "version": "1.0.4"
+  },
   "liberusoftware/module-control-panel-containers-livewire": {
     "path": "modules/control-panel-containers-livewire",
     "reference": "1d4aa092382f6ce790422abbcd057534d0b38029",
@@ -686,6 +694,14 @@
     "source_signature": "83ae9bbd36894dbe981bedc6ae82bedf93a3c45ada000ef0607b633c2d669a3c",
     "source_tree": "75873406e8e69ba082d3e089e886991fc41c82da",
     "version": "1.0.3"
+  },
+  "liberusoftware/module-control-panel-control-core-filament": {
+    "path": "modules/control-panel-control-core-filament",
+    "reference": "cf8ded72a4d4f5e839e4ed0a89ed04b8341140e1",
+    "repository": "https://github.com/liberusoftware/module-control-panel-control-core-filament",
+    "source_signature": "f7570035f2b7bf86e6cdd5b1dffdba35fc54db85d4ce693bc4e0f54d78ebe316",
+    "source_tree": "54187069690aec3aa3692727eb840914d60b510c",
+    "version": "1.0.4"
   },
   "liberusoftware/module-control-panel-control-core-livewire": {
     "path": "modules/control-panel-control-core-livewire",
@@ -711,6 +727,14 @@
     "source_tree": "4dab50bb573aa7fd80a8834c3861566899e22df9",
     "version": "1.0.3"
   },
+  "liberusoftware/module-control-panel-databases-filament": {
+    "path": "modules/control-panel-databases-filament",
+    "reference": "31a04c991e42a1b5f88913fc98de80fcfb919a3b",
+    "repository": "https://github.com/liberusoftware/module-control-panel-databases-filament",
+    "source_signature": "589246f48d8325b1031cff99a60ac8ae08a1baa03e1c56975f09517693bb388d",
+    "source_tree": "e4192e527ec1ebd726e0773faad5bc573fca0b66",
+    "version": "1.0.4"
+  },
   "liberusoftware/module-control-panel-databases-livewire": {
     "path": "modules/control-panel-databases-livewire",
     "reference": "7bc8c0a9e4980a08522c510e4b21a2d15e978b53",
@@ -734,6 +758,14 @@
     "source_signature": "f6fb007e032c758bcc773b79c3217d733515ee6887e90d3ca5c3e11b24a276ed",
     "source_tree": "5ddcea5007174ccfa4960f394116411807baffe9",
     "version": "1.0.3"
+  },
+  "liberusoftware/module-control-panel-dns-filament": {
+    "path": "modules/control-panel-dns-filament",
+    "reference": "8cda436da178aea1b0d4a695bac1dc03642fa1ec",
+    "repository": "https://github.com/liberusoftware/module-control-panel-dns-filament",
+    "source_signature": "7199e7e566034bc990ca4a95485b2191e95279e3ca2e3005906a103e2a478b94",
+    "source_tree": "b3bdfd4f2d56112e2aef0cdea70712653471b498",
+    "version": "1.0.4"
   },
   "liberusoftware/module-control-panel-dns-livewire": {
     "path": "modules/control-panel-dns-livewire",
@@ -759,6 +791,14 @@
     "source_tree": "4aa8c60bc263d8728c794f2357588d2520ea15b2",
     "version": "1.0.3"
   },
+  "liberusoftware/module-control-panel-files-filament": {
+    "path": "modules/control-panel-files-filament",
+    "reference": "6235ee2593b97db47d537af353d7c4e04827ed83",
+    "repository": "https://github.com/liberusoftware/module-control-panel-files-filament",
+    "source_signature": "bc34c12a4dadaf2debb7866cbef956946c79947497423a2b1ef11a7e42cb8af4",
+    "source_tree": "e378b12627d9b02d2cc296454aa7d4f42eb7cd71",
+    "version": "1.0.4"
+  },
   "liberusoftware/module-control-panel-files-livewire": {
     "path": "modules/control-panel-files-livewire",
     "reference": "be425633658c1842b91797579a4d2d8c0a575e87",
@@ -782,6 +822,14 @@
     "source_signature": "15050d9ed656fbe52f54ace5035852fd63bd394d6f8cf046c566f892903115ad",
     "source_tree": "f16212dd1912e6ccd45bda6f11e7519751f5d621",
     "version": "1.0.2"
+  },
+  "liberusoftware/module-control-panel-kubernetes-filament": {
+    "path": "modules/control-panel-kubernetes-filament",
+    "reference": "2b6526d3a894ed69951a5b01d5ae42d7d930d1f4",
+    "repository": "https://github.com/liberusoftware/module-control-panel-kubernetes-filament",
+    "source_signature": "53b4758ac0c29e9155d95e3522c5036095ffe26e4afe6be3a1c6fd5d8ed0dce6",
+    "source_tree": "fd8dd6089b7adb3e9a2ea55b8574d9a406f4cbdb",
+    "version": "1.0.4"
   },
   "liberusoftware/module-control-panel-kubernetes-livewire": {
     "path": "modules/control-panel-kubernetes-livewire",
@@ -807,6 +855,14 @@
     "source_tree": "fae9668cd4c119c57a4eb4e5d99dc3b4c36cc912",
     "version": "1.0.2"
   },
+  "liberusoftware/module-control-panel-mail-filament": {
+    "path": "modules/control-panel-mail-filament",
+    "reference": "e0736152067cb487eba7ac1fdda33426b83946db",
+    "repository": "https://github.com/liberusoftware/module-control-panel-mail-filament",
+    "source_signature": "436d0c82ddd1aa640872d5a9f1c78dc0d441163170d6c37e5403c19aeb467a20",
+    "source_tree": "068b10caafae2bc6f6b60838fe3f87772ec4b477",
+    "version": "1.0.3"
+  },
   "liberusoftware/module-control-panel-mail-livewire": {
     "path": "modules/control-panel-mail-livewire",
     "reference": "c3ab07b5e8e00cc502d4fafab69750a566a13555",
@@ -830,6 +886,14 @@
     "source_signature": "f0f5ae394bed5ad133d51f5f20c06d5dc2e7c15672d990eaba8ca03c56b7cda5",
     "source_tree": "6f787dc2b20f73421cf7d0509e60106d28497274",
     "version": "1.0.2"
+  },
+  "liberusoftware/module-control-panel-monitoring-filament": {
+    "path": "modules/control-panel-monitoring-filament",
+    "reference": "e3113e476ce665d5fe3a026c4d0447f7b1551815",
+    "repository": "https://github.com/liberusoftware/module-control-panel-monitoring-filament",
+    "source_signature": "9d52aadad57dda00c986ad8ebbcc2879dd5c505509d26adaaccd9d49c55f7137",
+    "source_tree": "004d4b47bef074a148c8294d165bbe923f0c0817",
+    "version": "1.0.3"
   },
   "liberusoftware/module-control-panel-monitoring-livewire": {
     "path": "modules/control-panel-monitoring-livewire",
@@ -855,6 +919,14 @@
     "source_tree": "b4876f0ae07b48576228c4ef7847c5e58342e383",
     "version": "1.0.2"
   },
+  "liberusoftware/module-control-panel-os-adapters-filament": {
+    "path": "modules/control-panel-os-adapters-filament",
+    "reference": "48718def1cc715102254ab72c7f92c943929599c",
+    "repository": "https://github.com/liberusoftware/module-control-panel-os-adapters-filament",
+    "source_signature": "9b03b2621e0870198b07c0fc7f2f8dc9f34feb48cdc4b8bd3837dd387cec081d",
+    "source_tree": "f04b554dd7295a135c7bddbf8e9c284cf597a34e",
+    "version": "1.0.4"
+  },
   "liberusoftware/module-control-panel-os-adapters-livewire": {
     "path": "modules/control-panel-os-adapters-livewire",
     "reference": "1f2a4edbbbfa421349ec0eec8bcd834d9c37e37c",
@@ -878,6 +950,14 @@
     "source_signature": "b9581c7b91b32e3a34dd72a44d922478bba799acb356e36c7fd6938065a8b73d",
     "source_tree": "f0a153c6db0a860f75c6913a12020aec82f1dae9",
     "version": "1.0.2"
+  },
+  "liberusoftware/module-control-panel-security-filament": {
+    "path": "modules/control-panel-security-filament",
+    "reference": "1a118f3eea771c9f82deebd38399dd539fbc7a27",
+    "repository": "https://github.com/liberusoftware/module-control-panel-security-filament",
+    "source_signature": "6f6fdfb6748935e3f9bb59800e5a97e7f09bc6462d7f90d679615185dd70d735",
+    "source_tree": "82ac1dc28171b580c42ab92b919b8bc856ed8c8f",
+    "version": "1.0.3"
   },
   "liberusoftware/module-control-panel-security-livewire": {
     "path": "modules/control-panel-security-livewire",
@@ -903,6 +983,14 @@
     "source_tree": "238e75e1a0eb604c375b0f92e5ad4a60018c7827",
     "version": "1.0.3"
   },
+  "liberusoftware/module-control-panel-web-hosting-filament": {
+    "path": "modules/control-panel-web-hosting-filament",
+    "reference": "e87fecf2b27f2af70269825e01cf065f98285e6c",
+    "repository": "https://github.com/liberusoftware/module-control-panel-web-hosting-filament",
+    "source_signature": "f869d3c85cb693d66d856bd87a08ceca0ae5b905bc31b2f5b47f24bda9ae228e",
+    "source_tree": "56de92a655f93e8f1558a0d44c568e206ddc4540",
+    "version": "1.0.4"
+  },
   "liberusoftware/module-control-panel-web-hosting-livewire": {
     "path": "modules/control-panel-web-hosting-livewire",
     "reference": "420b3bea66765d6e204b079b145d1cf50263cac2",
@@ -913,195 +1001,307 @@
   },
   "liberusoftware/module-manager-api": {
     "path": "modules/module-manager-api",
-    "reference": "7d0409d833ab5194820c35e5a7c85d808a0a3133",
+    "reference": "c5bef18b72762a833fcec666b30960846b0e3b8b",
     "repository": "https://github.com/liberusoftware/module-module-manager-api",
-    "source_signature": "30b1de8723ca1087bf729c7010bfca110026871fa2da51fc1ad9deb5f5d0ccdd",
-    "source_tree": "03847bbd067fc78503115e97a2bc4f9cb7df9f61",
-    "version": "1.0.2"
+    "source_signature": "e891706098aa9bba419a6ca4fa1622dc84edf0dada2c267136df9c679e4ca847",
+    "source_tree": "2946b99c2fb56e4506558a751551ad84cad4e0f5",
+    "version": "1.0.3"
   },
   "liberusoftware/module-manager-livewire": {
     "path": "modules/module-manager-livewire",
-    "reference": "355f4383034793dce4f9892eb2ae9ad919eb8f83",
+    "reference": "1bbb6bfb60bcc07e71d754615e704878f8231a11",
     "repository": "https://github.com/liberusoftware/module-module-manager-livewire",
-    "source_signature": "eacf572f1354b97e175a324c1981aefe2f59750179cbe1463b1adff8a3d89034",
-    "source_tree": "22d64487dacf9c932d0ae020f837c253f4b0c20e",
-    "version": "1.0.3"
+    "source_signature": "9267abcf57c8b7bee923337fa3d8bc31c1595b62d73b526509607960988f6190",
+    "source_tree": "4fbfc00977cfc9dadd751da866a6f2d86b039c38",
+    "version": "1.0.4"
   },
   "liberusoftware/notifications": {
     "path": "modules/notifications",
-    "reference": "b187fa63ac3f31d4ddc2aa6f1105e39d01e76f7d",
+    "reference": "682509961c7f9cc94c86fd19081e18fa0fa9cda0",
     "repository": "https://github.com/liberusoftware/module-notifications",
-    "source_signature": "26d30f6bf7796d81f1a460eb1500deb4422128305982c2ae3f8e00de1020bc51",
-    "source_tree": "d637718847638a111ca69e2d302105859d156430",
-    "version": "1.5.1"
+    "source_signature": "89572723f46c3cace4037eb268eb2b09f5dfe3876c2bf2c0fa16a9006813475a",
+    "source_tree": "5d583091f43b17ae931f2db0e013e349c6a9fb2c",
+    "version": "1.5.2"
   },
   "liberusoftware/notifications-api": {
     "path": "modules/notifications-api",
-    "reference": "1838732318b953fa74c9f907960e005ddc0876b0",
+    "reference": "378cff29dba8be9378b5fb0d40be96cf794ef558",
     "repository": "https://github.com/liberusoftware/module-notifications-api",
-    "source_signature": "02bd0b561259578d12e0f80a5831eb1e7eeecb152e60560595ece9a097f2d269",
-    "source_tree": "b4f1467323677f5c1d606d5ce2b874e5cdec6a8b",
-    "version": "1.0.2"
+    "source_signature": "221ec12e9527b2e6e24ae8126f02201ba1b17fd91a45ef1e016eac81a762d437",
+    "source_tree": "f9ce07c5de78913219a9aedd67b557ec2e64ef6e",
+    "version": "1.0.3"
+  },
+  "liberusoftware/notifications-filament": {
+    "path": "modules/notifications-filament",
+    "reference": "cbba315bdc5efcea5f179bed0537b8471e667da7",
+    "repository": "https://github.com/liberusoftware/module-notifications-filament",
+    "source_signature": "7da650645f59918d6378d2dbd0e977686762239c0338c73a04c6773e03897217",
+    "source_tree": "32d5c82ba773e93dc10e29222ae08bd911114486",
+    "version": "1.1.2"
   },
   "liberusoftware/notifications-livewire": {
     "path": "modules/notifications-livewire",
-    "reference": "94fea67c0b968972a9ac24f0a637ede2cbf50fef",
+    "reference": "1a2ebe378b40eba819415bc15f6998c34072a70e",
     "repository": "https://github.com/liberusoftware/module-notifications-livewire",
-    "source_signature": "d9613a5dfa2edc7709b62f7f3324f3b0b645b47447b66b29034dcd24276b5681",
-    "source_tree": "3412c5775a2e45cb86d03f0249e13151e3e59931",
-    "version": "1.0.3"
+    "source_signature": "ea91d44384a5e727dfdb8144f1f53b8018dc94552589a715c20b480f43d40ce0",
+    "source_tree": "90299c6624a40dc9a8e4c24f2dfc2a1bc53534aa",
+    "version": "1.0.4"
   },
   "liberusoftware/observability": {
     "path": "modules/observability",
-    "reference": "093591947f97d89016572c3642166b491d028dd2",
+    "reference": "f6972256cc4dfd70e8de86a58ca7ad182add667a",
     "repository": "https://github.com/liberusoftware/module-observability",
-    "source_signature": "7acacba40e9dfdf4285cb9e81761e27acb60387e99c9ecd3bfc8b0e8d2bede5d",
-    "source_tree": "482399ca144d874b9e260ef5a0e265a0d809d00f",
-    "version": "1.4.7"
+    "source_signature": "cb257cdad59c83e9c5a8e94ef1d5d9bf48e78278770ec48bb525df02c79b9e37",
+    "source_tree": "41a2b52207e3fb25cc0884fe41016c29352a84ef",
+    "version": "1.5.1"
   },
   "liberusoftware/observability-api": {
     "path": "modules/observability-api",
-    "reference": "69c7e5f99f3bace70ebda990cba869ce2e4e8ad6",
+    "reference": "4bdc822074e9dae68eb2b54467649294fbfcca0c",
     "repository": "https://github.com/liberusoftware/module-observability-api",
-    "source_signature": "fc545dfaa3c60ccaaf624118773945e7f1ac13451a3093abcd32658e7d04a5ab",
-    "source_tree": "4b654fbb05285b5f2ff4543c6097e625fc22feb0",
-    "version": "1.0.2"
+    "source_signature": "fb1de75a4672440572087c7ccaf596e0593fb5dc977c7c2e1ab080affe7da5ee",
+    "source_tree": "16f3208a058d8f7b19d5fbc9b9b5ad2e5d5925aa",
+    "version": "1.0.3"
+  },
+  "liberusoftware/observability-filament": {
+    "path": "modules/observability-filament",
+    "reference": "bf6fce030fb70ccbe417fb0f60749dfc07929ff9",
+    "repository": "https://github.com/liberusoftware/module-observability-filament",
+    "source_signature": "2242827edc15994b58fbbcf543de7ead2d25f24e39e2b3ddc01a89174f81b6fe",
+    "source_tree": "522e1ca5e3023560438ef89770ab7cf729ab8781",
+    "version": "1.1.2"
   },
   "liberusoftware/observability-livewire": {
     "path": "modules/observability-livewire",
-    "reference": "6e5732dd553695231befd963ae38eadc6a63d0df",
+    "reference": "4441ca27db8704e6c0b8fcf9f2db4afb012539f5",
     "repository": "https://github.com/liberusoftware/module-observability-livewire",
-    "source_signature": "beeb5e5dffea74f5dfc9447a773e2185996acc659383247fd9dc2489862eee0a",
-    "source_tree": "2431842616180a65d345414cc65aebc674496b5d",
-    "version": "1.0.3"
+    "source_signature": "c72573c23dc2d41545a3bf4300801038b1628ad6e53d664eb4fdb61ace8cb8a8",
+    "source_tree": "a34ba59dbfb7fe9ea79e627b0edbcdb2cd672d47",
+    "version": "1.0.4"
+  },
+  "liberusoftware/organizations-teams": {
+    "path": "modules/organizations-teams",
+    "reference": "57a023aa99cf0b5aca1b124684407a76e8bd48b8",
+    "repository": "https://github.com/liberusoftware/module-organizations-teams",
+    "source_signature": "cb035467c0a349969f7ed869f7bc31969c4706a4e98d7696ce75f2da45173de0",
+    "source_tree": "a0e920c539ec874a9dd99125522fbbe7c2dc9076",
+    "version": "1.15.0"
   },
   "liberusoftware/organizations-teams-api": {
     "path": "modules/organizations-teams-api",
-    "reference": "9e2e29ef876ba6b38dd9ab2e22eb2887768b213c",
+    "reference": "607ab9d07239bbe070ad61e073dc0c3c2b4fde26",
     "repository": "https://github.com/liberusoftware/module-organizations-teams-api",
-    "source_signature": "63fee8e76eaa46922b1eb89573e826e4ebd3b9bcfa09bf9ffaa77935267030b0",
-    "source_tree": "c082c0c5a5b345c842dfb2460a1639f3ab1d4b2a",
-    "version": "1.0.2"
+    "source_signature": "cb4e4341613b0eb12fb6f0615945d84c8a709a1fac5dc582bf8eaeef78c81727",
+    "source_tree": "37a9a9111fc19db7b6b7ef891e38a21c93c02779",
+    "version": "1.0.3"
+  },
+  "liberusoftware/organizations-teams-filament": {
+    "path": "modules/organizations-teams-filament",
+    "reference": "f52ae592d1424531b6eae8ed3d58856436e29eac",
+    "repository": "https://github.com/liberusoftware/module-organizations-teams-filament",
+    "source_signature": "ef80e97bcd5a796492693add2a4c7092af4ad14cd55ae71dfed1c0eb81ca7b05",
+    "source_tree": "fc77e2e0ab08d43625f500968ca26c9491d9c641",
+    "version": "1.8.0"
   },
   "liberusoftware/organizations-teams-livewire": {
     "path": "modules/organizations-teams-livewire",
-    "reference": "ed327194fb82f2473f7dfacf9233168be6444d55",
+    "reference": "607163a2444e4496defc292fa60569147b9efd7a",
     "repository": "https://github.com/liberusoftware/module-organizations-teams-livewire",
-    "source_signature": "4601a20035f8d8813a9719eb83d04c04ced320887d663dcdd01c98e6c87823e4",
-    "source_tree": "2c3f0c46f41c91555a018c59ee94678595f42686",
-    "version": "1.0.3"
+    "source_signature": "78e943c1114f8e908b246f51d2412631511f2761848e8ea4a40b2b2e409f4c9a",
+    "source_tree": "c14af220d926a3563f2cc59d1abf707cd248204f",
+    "version": "1.1.0"
   },
   "liberusoftware/profiles": {
     "path": "modules/profiles",
-    "reference": "2a429a0bd16c9ed582a009e19c9c9a71d5f2e7bb",
+    "reference": "68ca1997d7ee6e76d40c834adcee3fa70384714b",
     "repository": "https://github.com/liberusoftware/module-profiles",
-    "source_signature": "c0bcf1f42c0d00ff580f43cf0775554a836da7b14f8ce57be3eeba871f1242ad",
-    "source_tree": "3a2c247167926900315b2c3dbb2ee14585a07113",
-    "version": "1.6.0"
+    "source_signature": "f9c1f1b782e8c311b9d024f350fd372f2a4c251a98afea42bee2a113596d5a70",
+    "source_tree": "bf9ce1e64895d162c4773418e3f4156016bd9bc4",
+    "version": "1.6.3"
   },
   "liberusoftware/profiles-api": {
     "path": "modules/profiles-api",
-    "reference": "715786e3a5e9a0962ff69ce2031c57990302b215",
+    "reference": "491d7177fcfc9c7e9963ba491211ef3100238f15",
     "repository": "https://github.com/liberusoftware/module-profiles-api",
-    "source_signature": "27e0491f8f89392982efb3cfb907826d275cd3d5dc17ac73ca043f2a52ed97ce",
-    "source_tree": "1c5890e946fcbf9b86e584a817b6264f1e73b614",
-    "version": "1.0.2"
+    "source_signature": "cab7523f2f47e95c362eeaab9386cd6856a07d7d2d32e55abfc6590be654bb17",
+    "source_tree": "265050550e545ba1632e971d5e5c36fc2174b03a",
+    "version": "1.0.3"
+  },
+  "liberusoftware/profiles-filament": {
+    "path": "modules/profiles-filament",
+    "reference": "e84203f96f87f0a9c8071c9816008c36c0336e3d",
+    "repository": "https://github.com/liberusoftware/module-profiles-filament",
+    "source_signature": "ba4d478832daa970fe980cac3048c2068ee1bba8052a30b91af705761e08629f",
+    "source_tree": "541191b76ac8b2c8c309ce10c469baff9ee5a407",
+    "version": "1.1.2"
   },
   "liberusoftware/profiles-livewire": {
     "path": "modules/profiles-livewire",
-    "reference": "3ee4a744d3210dc51bdc3a9a8c792baedbbb49eb",
+    "reference": "654ddb4b5cccd4baace49b18c6d3eec91a964f8e",
     "repository": "https://github.com/liberusoftware/module-profiles-livewire",
-    "source_signature": "b050887974c87bcb2326f71fcae582efd9e97c213dcbf925c70bb5de03dc4e52",
-    "source_tree": "37f4a08c88f68eb3b172abb8a3c4b0772a7be29d",
-    "version": "1.0.3"
+    "source_signature": "15a826d001fae643b07328c1f795034d45913f94d118955c776d39c5a5081394",
+    "source_tree": "91c4472cf317092cf85fafe08931d0cc481ad33c",
+    "version": "1.0.4"
+  },
+  "liberusoftware/roles-permissions": {
+    "path": "modules/roles-permissions",
+    "reference": "b48c691249723dc6ea1b153b8773e627eb507662",
+    "repository": "https://github.com/liberusoftware/module-roles-permissions",
+    "source_signature": "4591e7726d34a478cfcbf411707c05e294b08e29fcc1a56a125d5fe7887d4df8",
+    "source_tree": "96c8a17fe13301942a87a39943acc3a44b1781ff",
+    "version": "1.10.0"
   },
   "liberusoftware/roles-permissions-api": {
     "path": "modules/roles-permissions-api",
-    "reference": "2a54e77c0690e65c3d1ffcf2aa88b2c9181e0577",
+    "reference": "2d6fa2bf8b0224706ecc1abccd19bac185ddc665",
     "repository": "https://github.com/liberusoftware/module-roles-permissions-api",
-    "source_signature": "15a568463518268cad49f0944b451f676c0ecd3b838436bf754f109f8dc9c675",
-    "source_tree": "ccbff9995d7af73d2416b077bef8ba28f32925b4",
-    "version": "1.1.0"
+    "source_signature": "cb52f8b3ca0194e3a5971f95890756d9b2a69d15d09d4e7fcb6a02d128568eb9",
+    "source_tree": "c3dd562a3ecfc2bc4981691ffc050bdb5446e560",
+    "version": "1.1.1"
+  },
+  "liberusoftware/roles-permissions-filament": {
+    "path": "modules/roles-permissions-filament",
+    "reference": "7419d7a9bdb9989b5b9868076734f4b360142588",
+    "repository": "https://github.com/liberusoftware/module-roles-permissions-filament",
+    "source_signature": "75dcfdaaeb67bc9ea075c17163afb75ba4ec4f4a2762cc53ba9c40f5aac2171f",
+    "source_tree": "898e9bdddf31c2677b1b66c97403b4cedd5ffb59",
+    "version": "1.8.1"
   },
   "liberusoftware/roles-permissions-livewire": {
     "path": "modules/roles-permissions-livewire",
-    "reference": "c627ec00448694bfd32fc33ce6bb257f42a6578b",
+    "reference": "143a4bc0d1de592c91e8c5533f98f7ca530905da",
     "repository": "https://github.com/liberusoftware/module-roles-permissions-livewire",
-    "source_signature": "7970f46fd8d5556b21c7f467e7a2de3522b07c749cb59c6e4bc5aaa787d2f169",
-    "source_tree": "978e3c0e6ac1ef980bb3d780218e7fa7be136f5d",
-    "version": "1.1.0"
+    "source_signature": "fa64bf7c6f24d74c74d541086c4648f28166ecdd8f7a5bec4a494b2e9eab1d77",
+    "source_tree": "30d2435dee9a1a66e657edb9d4653a8e8bfdeccd",
+    "version": "1.1.1"
+  },
+  "liberusoftware/scheduler-queues": {
+    "path": "modules/scheduler-queues",
+    "reference": "7cfd1d764d14605000a26657ff232d13b58ee7ab",
+    "repository": "https://github.com/liberusoftware/module-scheduler-queues",
+    "source_signature": "01bf8121b8d6fdf4b3393f22c86d4ea0399af64c286a9fe1f1f52a8c317dbbfe",
+    "source_tree": "2213acfcad4ddb35ab1896dc8ceed6b8133964cf",
+    "version": "1.7.1"
   },
   "liberusoftware/scheduler-queues-api": {
     "path": "modules/scheduler-queues-api",
-    "reference": "697cad9a1cab19501f2eb1197f3f4026c54e8f07",
+    "reference": "81118b8c3390c691934a30313861770ed9d98c05",
     "repository": "https://github.com/liberusoftware/module-scheduler-queues-api",
-    "source_signature": "095299d2a6b76f78885c5f77146dbb3e9b414030e276ab93602a85c3c5918931",
-    "source_tree": "9ecd22a9c9c4f62436b77245b1098d156c33b279",
-    "version": "1.1.0"
+    "source_signature": "c022caf3bb12a5bb24ec3501784b4f44afa54df079921763e75cc47ccdd5f437",
+    "source_tree": "70f343e73eef29b984571ef36f8275daa7ba0056",
+    "version": "1.1.1"
+  },
+  "liberusoftware/scheduler-queues-filament": {
+    "path": "modules/scheduler-queues-filament",
+    "reference": "fdb3a1ce078ace4470a88895f519cf595850bb41",
+    "repository": "https://github.com/liberusoftware/module-scheduler-queues-filament",
+    "source_signature": "298fd1f4c715c8338b190b55f1ba82bd759db5abf80c22ce8f4b280c24910241",
+    "source_tree": "ef9835f39eba713817c3af5902c2c0a525eaae14",
+    "version": "1.1.2"
   },
   "liberusoftware/scheduler-queues-livewire": {
     "path": "modules/scheduler-queues-livewire",
-    "reference": "3af253a8d5f9e7222a0c3b50c8c6f7cbd5ffff3e",
+    "reference": "79488fea8cb568a608e5295b9c3178132726ad11",
     "repository": "https://github.com/liberusoftware/module-scheduler-queues-livewire",
-    "source_signature": "575e38191ce8e3245e5c1d97e495fede55ea8dd82250b63226d2eb6950bfb965",
-    "source_tree": "9f07c1dfaebe2a62e1fbc6790a4de1033d280b81",
-    "version": "1.1.0"
+    "source_signature": "7a955733902da1370ed5fa7e31105db55ee2a806830bd01512b357bdb54463b9",
+    "source_tree": "9cf0cde461e6a2e6567870701bcad3d43294db92",
+    "version": "1.1.1"
+  },
+  "liberusoftware/search": {
+    "path": "modules/search",
+    "reference": "f9c408c21d06f8b8fdc373eb1740f72a859a5c4e",
+    "repository": "https://github.com/liberusoftware/module-search",
+    "source_signature": "d20349cdfe87e2921d981a0355149bb2442ac93093f86f2fa38a0f0954a20e8c",
+    "source_tree": "d76b3eebc0b5b37740aa206eb63d4a55f8988fcb",
+    "version": "1.9.1"
   },
   "liberusoftware/search-api": {
     "path": "modules/search-api",
-    "reference": "de4d387b081246e22aeb47149b412355c27a8c55",
+    "reference": "31898a7b19ad8ca8f5c5db8f43b88ad8167aa80f",
     "repository": "https://github.com/liberusoftware/module-search-api",
-    "source_signature": "1fb715fcdd3e32fe4beddd7a39977dbc79c65ea96e2dc181c85774282286da51",
-    "source_tree": "fb8f80908fcabaf4a841926759c1439dcde99450",
-    "version": "1.6.1"
+    "source_signature": "ca75c2d5d487e86681723d6fa341e3df3fb91f0d5a7412c4d9b656b0036c4da9",
+    "source_tree": "996d965fd2b6482e4d0a14fdb81077f096450ea4",
+    "version": "1.6.2"
+  },
+  "liberusoftware/search-filament": {
+    "path": "modules/search-filament",
+    "reference": "fde1a11421b0a3ee4f88cfd09d005ee338cfe075",
+    "repository": "https://github.com/liberusoftware/module-search-filament",
+    "source_signature": "5c59d7b78e0d0855f4ca45cd7e1a84745a6d2189a76f739413941b66d7f1eaae",
+    "source_tree": "caeb56f280aed370c0d05c06b40f8f6905548b73",
+    "version": "1.1.2"
   },
   "liberusoftware/search-livewire": {
     "path": "modules/search-livewire",
-    "reference": "4466ddb28c5cd9e026f2b28c2d69c26ae3c3a9ea",
+    "reference": "3daa0afe0a65f017db40c0fe8b6ddcfc79f434b6",
     "repository": "https://github.com/liberusoftware/module-search-livewire",
-    "source_signature": "9c57094232447eec2fbbcd3e8259633c11ee0057d19b11a438c599975964181f",
-    "source_tree": "b319cfb69cab9f1dfdd835e2db511bbb37f42ec4",
-    "version": "1.1.0"
+    "source_signature": "427e194cb98052ef8014010a769d1cd627b90267586c9c72ce5767f51b456c85",
+    "source_tree": "dbc6ca14dfa6290de3261f2aa7254be68348aef2",
+    "version": "1.1.1"
   },
   "liberusoftware/sessions-devices": {
     "path": "modules/sessions-devices",
-    "reference": "50174438d8f823f16390ca06093f67967ccb5c1d",
+    "reference": "6296274c48ff45c933ecd366c20e1ce2bd421e47",
     "repository": "https://github.com/liberusoftware/module-sessions-devices",
-    "source_signature": "aaa15409777dd8920ad9b02b13f2f7e6899581f4adaefd6c18e6258c30d099f0",
-    "source_tree": "86dff081059ee1edb16ebc24d6644f11a2ee2a63",
-    "version": "1.5.1"
+    "source_signature": "ac1dec6399fe9119bbb0023fbda2eb9ab29de7f9457a8d3b4f6887482cbae351",
+    "source_tree": "627bd5fee637163480efc4ff7209054bf8f280d8",
+    "version": "1.6.0"
   },
   "liberusoftware/sessions-devices-api": {
     "path": "modules/sessions-devices-api",
-    "reference": "4d09bbbfe4d84d3997e177ab49e52955fdae64a9",
+    "reference": "8983e2dadabd5a724766c86217f879b5b09fcf04",
     "repository": "https://github.com/liberusoftware/module-sessions-devices-api",
-    "source_signature": "a9646ac8fa2ea166b89dc8bc2b9ff85b9cb9ef1cbd214d742fb855ddbf2af413",
-    "source_tree": "cc208832b24d1da1a6880ab7d45d5ababea9f646",
-    "version": "1.1.0"
+    "source_signature": "a2f2e2ed2a7f4f894d1de15acbdac7ca1f07b3e5ffa928dcec1a06f7dd70f922",
+    "source_tree": "5b28e7db07ac84cb0d6dafeeb0bb0e33659eeb12",
+    "version": "1.1.1"
+  },
+  "liberusoftware/sessions-devices-filament": {
+    "path": "modules/sessions-devices-filament",
+    "reference": "5ae3d684fdf845ed992ee9035290ce217cc1e926",
+    "repository": "https://github.com/liberusoftware/module-sessions-devices-filament",
+    "source_signature": "867829dfd4344cc900abc7822e05a1467b5d72d07e09ecf076bf0e598bd0b8f6",
+    "source_tree": "e900f9b7fe67704a22b91dd27ff45f38cf33827e",
+    "version": "1.6.5"
   },
   "liberusoftware/sessions-devices-livewire": {
     "path": "modules/sessions-devices-livewire",
-    "reference": "967460549206420657a1916ac03940de66f8d05e",
+    "reference": "3290a86a6fbaeebca45051833b5edc5f6189f198",
     "repository": "https://github.com/liberusoftware/module-sessions-devices-livewire",
-    "source_signature": "95a92c73dd5895b98a9d8ca15c31a3e72050608eccee51041dfa9c210a7c48ce",
-    "source_tree": "40cac249c5033bb312648e69310f1a1e6e3531bd",
-    "version": "1.1.0"
+    "source_signature": "79430693395187070cad6308768be78336f102b0882b7224fae431132d1394af",
+    "source_tree": "1e742bcd4c9874b2a02f796a9292ad4a6dbe84d6",
+    "version": "1.1.1"
+  },
+  "liberusoftware/settings": {
+    "path": "modules/settings",
+    "reference": "07eb1218a48878755d608e1321abf78918a6fb70",
+    "repository": "https://github.com/liberusoftware/module-settings",
+    "source_signature": "8bb7f74e254be5d5c8de2e40e91e4bd4ecf93a3bf69a9a4bbe64e109cf7dfd27",
+    "source_tree": "3f74f437305771eb06999c9c4d06c557f423e39f",
+    "version": "1.6.1"
   },
   "liberusoftware/settings-api": {
     "path": "modules/settings-api",
-    "reference": "0ec54d1143608098c77337920363fc8693a353d8",
+    "reference": "774b4a365f5679eb7c24d775195261a94592a2a9",
     "repository": "https://github.com/liberusoftware/module-settings-api",
-    "source_signature": "3909592c2c2bb425af6b37399f5a044b7d1ad3c8040bbc219349998d1e768631",
-    "source_tree": "5bb468bee6f0353740cf61da223b47ff95676825",
-    "version": "1.1.0"
+    "source_signature": "d7568c852aea0dbeb410b74a0905aa09deaa6297fa212e2d6a5abd58f136ddeb",
+    "source_tree": "d114706f05545d0501e0444913a001eee69fc260",
+    "version": "1.1.1"
+  },
+  "liberusoftware/settings-filament": {
+    "path": "modules/settings-filament",
+    "reference": "d1361082cbf81efc86f73542b7ad272d40cc110e",
+    "repository": "https://github.com/liberusoftware/module-settings-filament",
+    "source_signature": "c1fc41436dcb483990267eaebcfd8e193f30de32634e01a6f50267f96f5a518c",
+    "source_tree": "96664dc2d70bccb914f264465e93e46ce8b58ada",
+    "version": "1.7.0"
   },
   "liberusoftware/settings-livewire": {
     "path": "modules/settings-livewire",
-    "reference": "9175b5d42549b14c527149ff35a460017b89bf6a",
+    "reference": "f4f17bb0966cc9f6cb0751614cdb68cf929572d3",
     "repository": "https://github.com/liberusoftware/module-settings-livewire",
-    "source_signature": "db81eb445f45305f04f5540059bce83d5466c969fe41d4cbc9b3654a9d0c7272",
-    "source_tree": "45cff815d82c25c18be6a5959c8ac87cba3fbe65",
-    "version": "1.1.0"
+    "source_signature": "426fcb059217394875d75114d114d8233a8706d7c46cc7bb33fe22022ed4a6c1",
+    "source_tree": "9df0dffdbcfa3115c50939b30af5a687fec3c5d0",
+    "version": "1.1.1"
   },
   "liberusoftware/tenancy": {
     "path": "modules/tenancy",
@@ -1119,6 +1319,14 @@
     "source_tree": "af88bbfa36593a4fbed8284a61d98f30658868a4",
     "version": "2.3.0"
   },
+  "liberusoftware/theme-clear-signal": {
+    "path": "themes/clear-signal",
+    "reference": "500c9b1f8a22e1d64abf2221687fbd5de6e27c76",
+    "repository": "https://github.com/liberusoftware/theme-clear-signal",
+    "source_signature": "ab6c677638897cd78fe7f63c07cad59c284b670aa767a2cfca0e4ce84422ce3f",
+    "source_tree": "3c2087da16a4b0e48c6c8f2810b1d7762d8c5980",
+    "version": "1.9.0"
+  },
   "liberusoftware/theme-dark": {
     "path": "themes/dark",
     "reference": "abc6fa5c8a815b64df3b37a8eecf55cb6bd4c5ee",
@@ -1127,61 +1335,77 @@
     "source_tree": "9f6068f5ca8da1331ceb882ec20fb7b434fefc19",
     "version": "1.10.0"
   },
+  "liberusoftware/theme-default": {
+    "path": "themes/default",
+    "reference": "981f81f9f72261fc72c0641e554da4f761dba7b0",
+    "repository": "https://github.com/liberusoftware/theme-default",
+    "source_signature": "5a6d5fca80ff251a2bd79cd7c36e9f442b0dd92453745f082d93680797c415db",
+    "source_tree": "d9def70b350f2da2551e9085b79c4e27b8af9a49",
+    "version": "1.11.0"
+  },
   "liberusoftware/theme-support": {
     "path": "modules/theme-support",
-    "reference": "2054ff4ca044b5fae23c7d8ad62e30f3103cbcd2",
+    "reference": "4d95781460f284858998bbe299480ccdef76df7b",
     "repository": "https://github.com/liberusoftware/module-theme-support",
-    "source_signature": "30b7fa4a0c18515b3efe01d7d9dabe63b2d2be0b7c6c551149fdd6e7e3977c75",
-    "source_tree": "b86dc53e5391f4ea2c8485db79c0437da049783a",
-    "version": "1.8.2"
+    "source_signature": "2b1e8306c7e38dcaaec3bb606c51ad70021b2f18a2d42f4aae5dba5fb64374e7",
+    "source_tree": "f1a656f0689d9046b1e3ae21761ec14fb9b723d4",
+    "version": "1.10.0"
   },
   "liberusoftware/theme-support-livewire": {
     "path": "modules/theme-support-livewire",
-    "reference": "808a95a465b2702923921f07b21a5cb9b0982663",
+    "reference": "5489f3c39ce212abcec9f9b2ad83171074ee2df0",
     "repository": "https://github.com/liberusoftware/module-theme-support-livewire",
-    "source_signature": "8d037f1a0027ab325b948ff2327e59380e8d910efeb5e435cb5a2b62bba86f8f",
-    "source_tree": "ec54af6eb72a681166cd41f4bb7ca88ebf1c2612",
-    "version": "1.6.1"
+    "source_signature": "b4bcbdf0cf83f2d46e69c6bcd2e53b0d87874269d006e3be2722d3610c0562d9",
+    "source_tree": "114bcdd06d9995291dc451a936dac0fb51539d5a",
+    "version": "1.7.0"
   },
   "liberusoftware/two-factor-authentication": {
     "path": "modules/two-factor-authentication",
-    "reference": "3ca80cbc17980d9749faf765c0db847ba43c4d29",
+    "reference": "b97a779848472c03cb20f3e9ac825ffc1173f798",
     "repository": "https://github.com/liberusoftware/module-two-factor-authentication",
-    "source_signature": "bdc7d5e730187b97a8d079b0a4dcf690e113a9c7d76149e48aeabe9066abf199",
-    "source_tree": "21c52926225fb1ae0bfffe3ef3dd15535a9fecb2",
-    "version": "1.4.6"
+    "source_signature": "c889b4e4652a87355ae80d4075d71a00efbe2e94e3ed4a556752cd7b19f3894c",
+    "source_tree": "b98b74a714b5aac312047e16c73b8efbf4d743b9",
+    "version": "1.5.0"
   },
   "liberusoftware/two-factor-authentication-api": {
     "path": "modules/two-factor-authentication-api",
-    "reference": "899e14b098bf82af7fe020a57902523581fcd63d",
+    "reference": "a814757747983318a5242fee08f846d889c499e8",
     "repository": "https://github.com/liberusoftware/module-two-factor-authentication-api",
-    "source_signature": "a156d25c647d6d46d9c9b0b244f7a7e9ef84a036bb18653a1a770b2b9aa70ed1",
-    "source_tree": "a4b67000e535d679e68a2ca822d83ed1b70a2a92",
-    "version": "1.1.0"
+    "source_signature": "c95b6e138822182b529dc69a9f1042b4141a6643cfda2aceb5769cc315663d4f",
+    "source_tree": "55d8e1896ff9a3c8685cad35d8edca8e52f4e4df",
+    "version": "1.1.1"
+  },
+  "liberusoftware/two-factor-authentication-filament": {
+    "path": "modules/two-factor-authentication-filament",
+    "reference": "58619883d7f4ad123ac7ee14196e31903d0ebb57",
+    "repository": "https://github.com/liberusoftware/module-two-factor-authentication-filament",
+    "source_signature": "1577d1b0c66fd68657ca2092c54b289948ba06ca6138c620bb16d87935cf1585",
+    "source_tree": "9af21def46b9ca5b8ef13b3b14dda2e978e92b83",
+    "version": "1.1.2"
   },
   "liberusoftware/two-factor-authentication-livewire": {
     "path": "modules/two-factor-authentication-livewire",
-    "reference": "5e998edd200193decb0dc9c37a89ab5fe0b1743a",
+    "reference": "44ab1ea5fdf826954eb4ad2f13ea9f968e6b3e43",
     "repository": "https://github.com/liberusoftware/module-two-factor-authentication-livewire",
-    "source_signature": "8e00af74ee18ec82f982abe970717f355c17b287e476208eaf5135bb644f7906",
-    "source_tree": "e3b5d3359ab7a77c2b0b5b89be719407f37fe800",
-    "version": "1.1.0"
+    "source_signature": "ba37ea9f45e88a2ff3719fffc662f47e609e7781c0525d4cc3b0f44d73ed4de1",
+    "source_tree": "58f79583f6c5c33cec9728f16968e5b08ef4c6e5",
+    "version": "1.1.1"
   },
   "liberusoftware/users-roles": {
     "path": "modules/users-roles",
-    "reference": "4aa49df470411bdea1f54abd1a6e76c6173b68d9",
+    "reference": "6040ce61d58f32c5879adf7fd8b90beaead73264",
     "repository": "https://github.com/liberusoftware/module-users-roles",
-    "source_signature": "96033d42d8fc17173e90e6666fb0019d2b232b7ff059b4f520990da2fd7047bc",
-    "source_tree": "4bae1d5190dfbfabb38b1427eeb20930b66738c2",
-    "version": "1.0.3"
+    "source_signature": "366571dec9b73e767638e72f564a9cc52b22918b9108233b9f483936e99f99df",
+    "source_tree": "1895cf869d0122400957288cd8fc2696fb3e9f17",
+    "version": "1.1.1"
   },
   "liberusoftware/webhooks": {
     "path": "modules/webhooks",
-    "reference": "840c0cdc9064abe3a2a61700d12901a60e585ae3",
+    "reference": "2a2668992a2eb41f4b5f0efdc65078e4c768bea1",
     "repository": "https://github.com/liberusoftware/module-webhooks",
-    "source_signature": "a745e5565822b3b055cac838750c61ce0883a5983fcbe531358a3a5a6e59946d",
-    "source_tree": "ea3d2986ba904f6b090f0bab790de3cf91886a68",
-    "version": "1.5.1"
+    "source_signature": "50b88f92b3a65f14b4d6ba93b37249e297627e9160c528a031d8c1f404065cec",
+    "source_tree": "bb57aab4fb7f8786aa85da20f895235537195aa4",
+    "version": "1.6.0"
   },
   "liberusoftware/webhooks-api": {
     "path": "modules/webhooks-api",
@@ -1191,12 +1415,20 @@
     "source_tree": "d0c470314157fc9e2a69af4da6fcadd93108d96b",
     "version": "1.0.2"
   },
+  "liberusoftware/webhooks-filament": {
+    "path": "modules/webhooks-filament",
+    "reference": "217b3689df9baa9732faa43da0c25d5517bf2e2e",
+    "repository": "https://github.com/liberusoftware/module-webhooks-filament",
+    "source_signature": "16500b548725d86f5e6e07f60de3e8a85ff5e467529443c3b96f125114aec37f",
+    "source_tree": "9bf6a71b790626d244a0e753038a7dbfd5558b71",
+    "version": "1.1.2"
+  },
   "liberusoftware/webhooks-livewire": {
     "path": "modules/webhooks-livewire",
-    "reference": "3d36994165e0edec89113e20ecf75f071bbb6f3d",
+    "reference": "54661387283157f5943cfc6892d1857884030949",
     "repository": "https://github.com/liberusoftware/module-webhooks-livewire",
-    "source_signature": "4f076fdbee692e27a4dd089baee49062ae362d4d15a9e9e06a24b8a8d1fade12",
-    "source_tree": "e7c91f73efdb8ff5a2b7a311adfc9ab346e312ac",
-    "version": "1.1.0"
+    "source_signature": "decd5fbb28f38cc7893e3b34739850470ce91685d5fc450a8c502e0a9ab295f7",
+    "source_tree": "773655a37a5d45e6bcc7ec8db9e4e4f6bbd8b24c",
+    "version": "1.1.1"
   }
 }
