@@ -57,11 +57,11 @@
   },
   "liberusoftware/analytics-core-livewire": {
     "path": "modules/analytics-core-livewire",
-    "reference": "8f0070985cb3a3d70e362dae07392263cdcb5cfa",
+    "reference": "2c15ded07b73f28c252b8301a57814669e380174",
     "repository": "https://github.com/liberusoftware/module-analytics-core-livewire",
-    "source_signature": "cdcb68b0d370b0e57473b9121f36bddaa2f1fa7d70e7e8b811054328f726d9d6",
-    "source_tree": "980fb8a730099bd6cc98e60d2de8a7534ac9aebb",
-    "version": "1.0.5"
+    "source_signature": "2a2c64b2327a357ee23bf067d5ae5fd6f4b6e3dbe23bc310f5e6e99bd54d55b0",
+    "source_tree": "0f78efcfcaf45b80fb141ff3962d741dd37f6ef6",
+    "version": "1.0.6"
   },
   "liberusoftware/analytics-google": {
     "path": "modules/analytics-google",
@@ -401,11 +401,11 @@
   },
   "liberusoftware/import-export-filament": {
     "path": "modules/import-export-filament",
-    "reference": "d32a1027255d503d65cc66d7b21aea4bc1aceb6a",
+    "reference": "8c0f291bae443cbd9ddc7df83e2ec7b14988387c",
     "repository": "https://github.com/liberusoftware/module-import-export-filament",
-    "source_signature": "580005649a9949a1b93c6382e26ee6a9f2f6bba9f2653f01ea823741d9b7d028",
-    "source_tree": "3585752652f1f1e648646e620126ab1edea166ef",
-    "version": "1.0.7"
+    "source_signature": "47a3b3a9f4dc270da3cf53d09a8163a9af4a9f8522dcd9e74c59ca2c3f183ea3",
+    "source_tree": "58d099dc4fb4dd9055d00518be4573fc564255f1",
+    "version": "1.0.8"
   },
   "liberusoftware/import-export-livewire": {
     "path": "modules/import-export-livewire",
@@ -1161,11 +1161,11 @@
   },
   "liberusoftware/roles-permissions-filament": {
     "path": "modules/roles-permissions-filament",
-    "reference": "7419d7a9bdb9989b5b9868076734f4b360142588",
+    "reference": "9c1b3169586277a6be4a02db19a2452f130e9ea2",
     "repository": "https://github.com/liberusoftware/module-roles-permissions-filament",
-    "source_signature": "75dcfdaaeb67bc9ea075c17163afb75ba4ec4f4a2762cc53ba9c40f5aac2171f",
-    "source_tree": "898e9bdddf31c2677b1b66c97403b4cedd5ffb59",
-    "version": "1.8.1"
+    "source_signature": "0ab25c77e85ac1c6c7ad7d3fa2d874c730f0264160f2db9a2b3dd46130b2564f",
+    "source_tree": "8abaab2af7ce425429d5c78ef5b9d0876c4818de",
+    "version": "1.8.2"
   },
   "liberusoftware/roles-permissions-livewire": {
     "path": "modules/roles-permissions-livewire",
