@@ -49,11 +49,11 @@
   },
   "liberusoftware/analytics-core-filament": {
     "path": "modules/analytics-core-filament",
-    "reference": "4e2715b014e55337e9201f26fb0cb136d4e91a29",
+    "reference": "1a8d728c3919fa36db7089e3f9d73e02da5dc4e2",
     "repository": "https://github.com/liberusoftware/module-analytics-core-filament",
-    "source_signature": "f07297ae607bc0d20ad79c959ec66c6bfba95a50102dd7468130e8e958532f92",
-    "source_tree": "aa947387e66c759f7034a6da1758ae49af3637f8",
-    "version": "1.2.3"
+    "source_signature": "1a752f9102f9ec72ddd2f455df2bd1d8630c1561fcb5cd2d523944a44a16d180",
+    "source_tree": "3867e56121babf3e9887679fee4073f1f5a629b6",
+    "version": "1.2.4"
   },
   "liberusoftware/analytics-core-livewire": {
     "path": "modules/analytics-core-livewire",
@@ -1161,11 +1161,11 @@
   },
   "liberusoftware/roles-permissions-filament": {
     "path": "modules/roles-permissions-filament",
-    "reference": "9c1b3169586277a6be4a02db19a2452f130e9ea2",
+    "reference": "1c025c7efb3e1311cd0bb76432de29f6c6bd2194",
     "repository": "https://github.com/liberusoftware/module-roles-permissions-filament",
-    "source_signature": "0ab25c77e85ac1c6c7ad7d3fa2d874c730f0264160f2db9a2b3dd46130b2564f",
-    "source_tree": "8abaab2af7ce425429d5c78ef5b9d0876c4818de",
-    "version": "1.8.2"
+    "source_signature": "d207a2125ecb9740607a07797721bc9f384025583e7f90e1770f9f63be4cd075",
+    "source_tree": "4c946bcd76575b5cf5f91778cb53a89a7ab01b73",
+    "version": "1.8.3"
   },
   "liberusoftware/roles-permissions-livewire": {
     "path": "modules/roles-permissions-livewire",
