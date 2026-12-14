@@ -5931,21 +5931,22 @@
         },
         {
             "name": "liberusoftware/analytics-core-filament",
-            "version": "1.2.3",
+            "version": "1.2.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/liberusoftware/module-analytics-core-filament.git",
-                "reference": "4e2715b014e55337e9201f26fb0cb136d4e91a29"
+                "reference": "1a8d728c3919fa36db7089e3f9d73e02da5dc4e2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/liberusoftware/module-analytics-core-filament/zipball/4e2715b014e55337e9201f26fb0cb136d4e91a29",
-                "reference": "4e2715b014e55337e9201f26fb0cb136d4e91a29",
+                "url": "https://api.github.com/repos/liberusoftware/module-analytics-core-filament/zipball/1a8d728c3919fa36db7089e3f9d73e02da5dc4e2",
+                "reference": "1a8d728c3919fa36db7089e3f9d73e02da5dc4e2",
                 "shasum": ""
             },
             "require": {
                 "filament/filament": "^5.11.0",
                 "liberusoftware/analytics-core": "^1.0",
+                "liberusoftware/organizations-teams-filament": "^1.0",
                 "php": "^8.5"
             },
             "require-dev": {
@@ -5973,9 +5974,9 @@
             "description": "Analytics Core filament presentation adapter.",
             "support": {
                 "issues": "https://github.com/liberusoftware/module-analytics-core-filament/issues",
-                "source": "https://github.com/liberusoftware/module-analytics-core-filament/tree/v1.2.3"
+                "source": "https://github.com/liberusoftware/module-analytics-core-filament/tree/v1.2.4"
             },
-            "time": "2026-11-25T13:26:18+00:00"
+            "time": "2026-12-14T12:47:25+00:00"
         },
         {
             "name": "liberusoftware/analytics-core-livewire",
@@ -12466,16 +12467,16 @@
         },
         {
             "name": "liberusoftware/roles-permissions-filament",
-            "version": "1.8.3",
+            "version": "1.8.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/liberusoftware/module-roles-permissions-filament.git",
-                "reference": "1c025c7efb3e1311cd0bb76432de29f6c6bd2194"
+                "reference": "31c7c3594c03322021a6844ae8c5ade5fd3cc28d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/liberusoftware/module-roles-permissions-filament/zipball/1c025c7efb3e1311cd0bb76432de29f6c6bd2194",
-                "reference": "1c025c7efb3e1311cd0bb76432de29f6c6bd2194",
+                "url": "https://api.github.com/repos/liberusoftware/module-roles-permissions-filament/zipball/31c7c3594c03322021a6844ae8c5ade5fd3cc28d",
+                "reference": "31c7c3594c03322021a6844ae8c5ade5fd3cc28d",
                 "shasum": ""
             },
             "require": {
@@ -12506,9 +12507,9 @@
             "description": "Filament Shield presentation adapter for Liberu authorization.",
             "support": {
                 "issues": "https://github.com/liberusoftware/module-roles-permissions-filament/issues",
-                "source": "https://github.com/liberusoftware/module-roles-permissions-filament/tree/v1.8.3"
+                "source": "https://github.com/liberusoftware/module-roles-permissions-filament/tree/v1.8.4"
             },
-            "time": "2026-12-14T12:47:05+00:00"
+            "time": "2026-12-14T12:57:24+00:00"
         },
         {
             "name": "liberusoftware/roles-permissions-livewire",
