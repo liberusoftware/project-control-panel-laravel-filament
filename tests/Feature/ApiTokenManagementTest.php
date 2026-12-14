@@ -4,7 +4,8 @@ declare(strict_types=1);
 
 use App\Models\User;
 use Illuminate\Foundation\Testing\RefreshDatabase;
-use Liberu\Foundation\ApiAccess\Support\TokenPolicy;
+use Illuminate\Support\Facades\DB;
+use Liberu\Foundation\Sessions\Queries\SessionReader;
 use Liberu\Foundation\SessionsDevicesFilament\Pages\AccountSecurity;
 
 uses(RefreshDatabase::class);
@@ -13,47 +14,44 @@ beforeEach(function (): void {
     $this->artisan('migrate');
 });
 
-it('creates bounded personal access tokens and only returns plaintext once', function (): void {
+it('lists the authenticated user sessions and identifies the current session', function (): void {
     $user = User::factory()->create();
     $this->actingAs($user);
+    $currentId = session()->getId();
+
+    DB::table('sessions')->insert([
+        ['id' => $currentId, 'user_id' => $user->id, 'ip_address' => '192.0.2.18', 'user_agent' => 'Browser', 'payload' => '', 'last_activity' => time()],
+        ['id' => 'other-session', 'user_id' => $user->id, 'ip_address' => '192.0.2.42', 'user_agent' => 'Browser', 'payload' => '', 'last_activity' => time() - 10],
+    ]);
+
     $page = app(AccountSecurity::class);
-    $page->tokenName = 'automation client';
-    $page->tokenAbilities = ['read', 'update'];
+    $page->mount(app(SessionReader::class));
 
-    $page->createToken(app(TokenPolicy::class));
-
-    $stored = $user->tokens()->first();
-    expect($stored)->not->toBeNull()
-        ->and($stored->name)->toBe('automation client')
-        ->and($stored->abilities)->toBe(['read', 'update'])
-        ->and($stored->token)->not->toBe($page->newToken)
-        ->and($page->tokens)->toHaveCount(1)
-        ->and($page->newToken)->not->toBeNull();
+    expect($page->sessions)->toHaveCount(2)
+        ->and($page->sessions->firstWhere('id', $currentId)->is_current)->toBeTrue()
+        ->and($page->sessions->firstWhere('id', $currentId)->ip_address)->toBe('192.0.2.0');
 });
 
-it('defaults a token without selected abilities to read-only', function (): void {
-    $user = User::factory()->create();
-    $this->actingAs($user);
-    $page = app(AccountSecurity::class);
-    $page->tokenName = 'read-only client';
-    $page->tokenAbilities = [];
-
-    $page->createToken(app(TokenPolicy::class));
-
-    expect($user->tokens()->first()->abilities)->toBe(['read']);
-});
-
-it('revokes only the authenticated users token', function (): void {
+it('revokes another session for the authenticated user while preserving the current session', function (): void {
     $user = User::factory()->create();
     $otherUser = User::factory()->create();
-    $userToken = $user->createToken('own token')->accessToken;
-    $otherToken = $otherUser->createToken('other token')->accessToken;
     $this->actingAs($user);
+    $currentId = session()->getId();
+
+    DB::table('sessions')->insert([
+        ['id' => $currentId, 'user_id' => $user->id, 'payload' => '', 'last_activity' => time()],
+        ['id' => 'other-session', 'user_id' => $user->id, 'payload' => '', 'last_activity' => time() - 10],
+        ['id' => 'other-user-session', 'user_id' => $otherUser->id, 'payload' => '', 'last_activity' => time() - 20],
+    ]);
+
+    $reader = app(SessionReader::class);
     $page = app(AccountSecurity::class);
+    $page->revoke('other-user-session', $reader);
+    expect(DB::table('sessions')->where('id', 'other-user-session')->exists())->toBeTrue();
 
-    $page->revokeToken((string) $otherToken->getKey());
-    expect($otherUser->tokens()->whereKey($otherToken->getKey())->exists())->toBeTrue();
+    $page->revoke('other-session', $reader);
+    $page->revoke($currentId, $reader);
 
-    $page->revokeToken((string) $userToken->getKey());
-    expect($user->tokens()->whereKey($userToken->getKey())->exists())->toBeFalse();
+    expect(DB::table('sessions')->where('id', 'other-session')->exists())->toBeFalse()
+        ->and(DB::table('sessions')->where('id', $currentId)->exists())->toBeTrue();
 });

@@ -2,9 +2,9 @@
 
 namespace Liberu\Foundation\AnalyticsCoreFilament\Widgets;
 
-use Liberu\CRM\Advertising\Models\AdvertisingAccount;
 use Filament\Widgets\StatsOverviewWidget as BaseWidget;
 use Filament\Widgets\StatsOverviewWidget\Stat;
+use Liberu\CRM\Advertising\Models\AdvertisingAccount;
 
 class AdPerformanceWidget extends BaseWidget
 {

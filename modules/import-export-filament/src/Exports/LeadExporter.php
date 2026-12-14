@@ -4,10 +4,10 @@ declare(strict_types=1);
 
 namespace Liberu\Foundation\ImportExportFilament\Exports;
 
-use Liberu\CRM\LeadCapture\Models\Lead;
 use Filament\Actions\Exports\ExportColumn;
 use Filament\Actions\Exports\Exporter;
 use Filament\Actions\Exports\Models\Export;
+use Liberu\CRM\LeadCapture\Models\Lead;
 
 /**
  * CSV/XLSX exporter for team leads. Used by the app-panel LeadResource header

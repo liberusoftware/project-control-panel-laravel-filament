@@ -4,9 +4,9 @@ declare(strict_types=1);
 
 namespace Liberu\Foundation\AnalyticsCoreFilament\App\Resources;
 
-use Liberu\Foundation\AnalyticsCoreFilament\Resources\AnalyticsDashboardResource\Pages\ViewAnalyticsDashboard;
-use Liberu\CRM\Core\Models\CrmContact as Contact;
 use Filament\Resources\Resource;
+use Liberu\CRM\Core\Models\CrmContact as Contact;
+use Liberu\Foundation\AnalyticsCoreFilament\Resources\AnalyticsDashboardResource\Pages\ViewAnalyticsDashboard;
 
 class AnalyticsDashboardResource extends Resource
 {

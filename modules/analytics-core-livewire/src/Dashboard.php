@@ -2,9 +2,9 @@
 
 namespace Liberu\Foundation\AnalyticsCoreLivewire;
 
-use Liberu\Analytics\Core\Models\DashboardWidget;
 use Illuminate\Contracts\View\Factory;
 use Illuminate\Contracts\View\View;
+use Liberu\Analytics\Core\Models\DashboardWidget;
 use Livewire\Component;
 
 class Dashboard extends Component

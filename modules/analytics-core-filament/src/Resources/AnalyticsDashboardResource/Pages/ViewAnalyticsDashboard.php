@@ -4,9 +4,9 @@ declare(strict_types=1);
 
 namespace Liberu\Foundation\AnalyticsCoreFilament\Resources\AnalyticsDashboardResource\Pages;
 
-use Liberu\Foundation\AnalyticsCoreFilament\App\Resources\AnalyticsDashboardResource;
 use Filament\Pages\Concerns\InteractsWithFormActions;
 use Filament\Resources\Pages\Page;
+use Liberu\Foundation\AnalyticsCoreFilament\App\Resources\AnalyticsDashboardResource;
 
 class ViewAnalyticsDashboard extends Page
 {

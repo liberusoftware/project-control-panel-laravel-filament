@@ -2,9 +2,9 @@
 
 namespace Liberu\Foundation\AnalyticsCoreLivewire;
 
-use Liberu\CRM\SalesWorkspace\Services\ReportingService;
 use Illuminate\Contracts\View\Factory;
 use Illuminate\Contracts\View\View;
+use Liberu\CRM\SalesWorkspace\Services\ReportingService;
 use Livewire\Component;
 
 class ReportCustomizer extends Component

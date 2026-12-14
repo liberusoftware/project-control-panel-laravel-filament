@@ -2,8 +2,6 @@
 
 namespace Liberu\Foundation\AnalyticsCoreFilament\Pages;
 
-use Liberu\Foundation\Organizations\Http\Middleware\SetFilamentDefaultTenant;
-use Liberu\CRM\SalesWorkspace\Services\ReportingService;
 use Barryvdh\DomPDF\Facade\Pdf;
 use Filament\Actions\Action;
 use Filament\Forms\Components\DatePicker;
@@ -13,6 +11,8 @@ use Filament\Panel;
 use Filament\Schemas\Schema;
 use Illuminate\Support\Facades\Log;
 use Illuminate\Support\Facades\Storage;
+use Liberu\CRM\SalesWorkspace\Services\ReportingService;
+use Liberu\Foundation\OrganizationsFilament\Http\Middleware\SetFilamentDefaultTenant;
 
 class ReportCustomizer extends Page
 {

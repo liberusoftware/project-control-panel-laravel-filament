@@ -4,10 +4,10 @@ declare(strict_types=1);
 
 namespace Liberu\Foundation\ImportExportFilament\Exports;
 
-use Liberu\CRM\Core\Models\CrmContact as Contact;
 use Filament\Actions\Exports\ExportColumn;
 use Filament\Actions\Exports\Exporter;
 use Filament\Actions\Exports\Models\Export;
+use Liberu\CRM\Core\Models\CrmContact as Contact;
 
 /**
  * CSV/XLSX exporter for team contacts. Used by the app-panel ContactResource

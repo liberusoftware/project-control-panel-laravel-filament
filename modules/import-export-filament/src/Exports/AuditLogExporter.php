@@ -4,10 +4,10 @@ declare(strict_types=1);
 
 namespace Liberu\Foundation\ImportExportFilament\Exports;
 
-use Liberu\CRM\Core\Models\AuditLog;
 use Filament\Actions\Exports\ExportColumn;
 use Filament\Actions\Exports\Exporter;
 use Filament\Actions\Exports\Models\Export;
+use Liberu\CRM\Core\Models\AuditLog;
 
 /**
  * CSV/XLSX exporter for the team audit log. Used by the app-panel

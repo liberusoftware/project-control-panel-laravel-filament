@@ -4,10 +4,10 @@ declare(strict_types=1);
 
 namespace Liberu\Foundation\ImportExportFilament\Exports;
 
-use Liberu\CRM\SalesWorkspace\Models\Opportunity;
 use Filament\Actions\Exports\ExportColumn;
 use Filament\Actions\Exports\Exporter;
 use Filament\Actions\Exports\Models\Export;
+use Liberu\CRM\SalesWorkspace\Models\Opportunity;
 
 /**
  * CSV/XLSX exporter for team opportunities. Used by the app-panel

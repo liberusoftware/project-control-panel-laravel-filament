@@ -4,9 +4,9 @@ declare(strict_types=1);
 
 namespace Liberu\Foundation\AnalyticsCoreFilament\Resources\AnalyticsDashboardResource\Pages;
 
-use Liberu\Foundation\AnalyticsCoreFilament\App\Resources\AnalyticsDashboardResource;
 use Filament\Actions\DeleteAction;
 use Filament\Resources\Pages\EditRecord;
+use Liberu\Foundation\AnalyticsCoreFilament\App\Resources\AnalyticsDashboardResource;
 
 class EditAnalyticsDashboard extends EditRecord
 {

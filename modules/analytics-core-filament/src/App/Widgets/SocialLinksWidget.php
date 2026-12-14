@@ -2,9 +2,9 @@
 
 namespace Liberu\Foundation\AnalyticsCoreFilament\App\Widgets;
 
-use Liberu\CRM\WhiteLabel\Settings\GeneralSettings;
 use Filament\Widgets\Widget;
 use Illuminate\Contracts\View\View;
+use Liberu\CRM\WhiteLabel\Settings\GeneralSettings;
 use Override;
 
 class SocialLinksWidget extends Widget

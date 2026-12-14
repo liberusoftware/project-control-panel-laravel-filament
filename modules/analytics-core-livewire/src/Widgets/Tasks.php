@@ -4,9 +4,9 @@ declare(strict_types=1);
 
 namespace Liberu\Foundation\AnalyticsCoreLivewire\Widgets;
 
-use Liberu\Analytics\Core\Models\DashboardWidget;
 use Illuminate\Contracts\View\Factory;
 use Illuminate\Contracts\View\View;
+use Liberu\Analytics\Core\Models\DashboardWidget;
 use Livewire\Component;
 
 class Tasks extends Component
