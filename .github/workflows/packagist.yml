@@ -16,7 +16,7 @@ jobs:
   publish:
     if: github.event_name == 'workflow_dispatch' || startsWith(github.event.release.tag_name, 'v')
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 180
     environment: packagist
     steps:
       - name: Check out the released source
