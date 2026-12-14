@@ -4,13 +4,6 @@ declare(strict_types=1);
 
 namespace Liberu\Foundation\AuditFilament\App\Resources;
 
-
-use Liberu\Foundation\Organizations\Filament\App\Resources\TeamRoleLogResource;
-use Liberu\Foundation\AuditFilament\App\Resources\AuditLogResource\Pages\ListAuditLogs;
-use Liberu\Foundation\AuditFilament\App\Resources\AuditLogResource\Pages\ViewAuditLog;
-use Liberu\CRM\Core\Filament\Concerns\EnforcesResourcePermissions;
-use Liberu\Foundation\ImportExportFilament\Exports\AuditLogExporter;
-use Liberu\CRM\Core\Models\AuditLog;
 use Filament\Actions\ExportAction;
 use Filament\Actions\ViewAction;
 use Filament\Resources\Resource;
@@ -20,6 +13,12 @@ use Filament\Tables\Table;
 use Illuminate\Auth\Access\Response;
 use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Support\Facades\Auth;
+use Liberu\CRM\Core\Filament\Concerns\EnforcesResourcePermissions;
+use Liberu\CRM\Core\Models\AuditLog;
+use Liberu\Foundation\AuditFilament\App\Resources\AuditLogResource\Pages\ListAuditLogs;
+use Liberu\Foundation\AuditFilament\App\Resources\AuditLogResource\Pages\ViewAuditLog;
+use Liberu\Foundation\ImportExportFilament\Exports\AuditLogExporter;
+use Liberu\Foundation\OrganizationsFilament\App\Resources\TeamRoleLogResource;
 
 /**
  * Team-scoped, read-only view of the team's full audit trail. AuditLog is

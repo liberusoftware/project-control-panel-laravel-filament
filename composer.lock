@@ -6889,21 +6889,23 @@
         },
         {
             "name": "liberusoftware/audit-filament",
-            "version": "1.1.3",
+            "version": "1.1.5",
             "source": {
                 "type": "git",
                 "url": "https://github.com/liberusoftware/module-audit-filament.git",
-                "reference": "123733dd2dbc3ea61a27b67b63c4c7471ede1c92"
+                "reference": "bb7ca2c343a70d83ee5e6a0d6c31dc9f5a8427b7"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/liberusoftware/module-audit-filament/zipball/123733dd2dbc3ea61a27b67b63c4c7471ede1c92",
-                "reference": "123733dd2dbc3ea61a27b67b63c4c7471ede1c92",
+                "url": "https://api.github.com/repos/liberusoftware/module-audit-filament/zipball/bb7ca2c343a70d83ee5e6a0d6c31dc9f5a8427b7",
+                "reference": "bb7ca2c343a70d83ee5e6a0d6c31dc9f5a8427b7",
                 "shasum": ""
             },
             "require": {
                 "filament/filament": "^5.11.0",
                 "liberusoftware/audit": "^1.0",
+                "liberusoftware/import-export-filament": "^1.0",
+                "liberusoftware/organizations-teams-filament": "^1.0",
                 "php": "^8.5"
             },
             "require-dev": {
@@ -6931,9 +6933,9 @@
             "description": "Audit filament presentation adapter.",
             "support": {
                 "issues": "https://github.com/liberusoftware/module-audit-filament/issues",
-                "source": "https://github.com/liberusoftware/module-audit-filament/tree/v1.1.3"
+                "source": "https://github.com/liberusoftware/module-audit-filament/tree/v1.1.5"
             },
-            "time": "2026-11-25T13:27:18+00:00"
+            "time": "2026-12-14T13:23:05+00:00"
         },
         {
             "name": "liberusoftware/audit-livewire",
@@ -8125,16 +8127,16 @@
         },
         {
             "name": "liberusoftware/import-export-filament",
-            "version": "1.0.7",
+            "version": "1.0.8",
             "source": {
                 "type": "git",
                 "url": "https://github.com/liberusoftware/module-import-export-filament.git",
-                "reference": "d32a1027255d503d65cc66d7b21aea4bc1aceb6a"
+                "reference": "8c0f291bae443cbd9ddc7df83e2ec7b14988387c"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/liberusoftware/module-import-export-filament/zipball/d32a1027255d503d65cc66d7b21aea4bc1aceb6a",
-                "reference": "d32a1027255d503d65cc66d7b21aea4bc1aceb6a",
+                "url": "https://api.github.com/repos/liberusoftware/module-import-export-filament/zipball/8c0f291bae443cbd9ddc7df83e2ec7b14988387c",
+                "reference": "8c0f291bae443cbd9ddc7df83e2ec7b14988387c",
                 "shasum": ""
             },
             "require": {
@@ -8167,9 +8169,9 @@
             "description": "Import and Export filament presentation adapter.",
             "support": {
                 "issues": "https://github.com/liberusoftware/module-import-export-filament/issues",
-                "source": "https://github.com/liberusoftware/module-import-export-filament/tree/v1.0.7"
+                "source": "https://github.com/liberusoftware/module-import-export-filament/tree/v1.0.8"
             },
-            "time": "2026-11-25T13:28:28+00:00"
+            "time": "2026-12-14T12:40:20+00:00"
         },
         {
             "name": "liberusoftware/import-export-livewire",
@@ -11416,16 +11418,16 @@
         },
         {
             "name": "liberusoftware/module-manager",
-            "version": "1.10.2",
+            "version": "1.10.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/liberusoftware/module-module-manager.git",
-                "reference": "8451fdf2eb0764c1d3ae341945a2a8f5592df9af"
+                "reference": "a9d7ea70e0c01637b03835b9440165e4a4d27e00"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/liberusoftware/module-module-manager/zipball/8451fdf2eb0764c1d3ae341945a2a8f5592df9af",
-                "reference": "8451fdf2eb0764c1d3ae341945a2a8f5592df9af",
+                "url": "https://api.github.com/repos/liberusoftware/module-module-manager/zipball/a9d7ea70e0c01637b03835b9440165e4a4d27e00",
+                "reference": "a9d7ea70e0c01637b03835b9440165e4a4d27e00",
                 "shasum": ""
             },
             "require": {
@@ -11457,9 +11459,9 @@
             "description": "Deterministic manifest discovery and runtime enablement for Liberu modules.",
             "support": {
                 "issues": "https://github.com/liberusoftware/module-module-manager/issues",
-                "source": "https://github.com/liberusoftware/module-module-manager/tree/v1.10.2"
+                "source": "https://github.com/liberusoftware/module-module-manager/tree/v1.10.4"
             },
-            "time": "2026-11-22T12:02:29+00:00"
+            "time": "2026-12-14T13:17:10+00:00"
         },
         {
             "name": "liberusoftware/module-manager-api",
