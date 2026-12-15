@@ -52,7 +52,13 @@ jobs:
         run: cp .env.example .env
 
       - name: Install dependencies
-        run: composer install --no-interaction --prefer-dist --optimize-autoloader
+        run: composer install --no-interaction --prefer-dist --no-scripts
+
+      - name: Restore tracked module sources
+        run: |
+          git restore --source=HEAD --worktree -- modules themes
+          git clean -fd -- modules themes
+          composer dump-autoload --no-interaction --optimize
 
       - name: Build frontend assets
         run: npm ci --no-audit --no-fund && npm run build

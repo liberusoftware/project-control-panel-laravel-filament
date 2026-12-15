@@ -75,7 +75,8 @@ jobs:
 
       - name: Restore tracked module sources
         run: |
-          git restore --worktree -- modules themes
+          git restore --source=HEAD --worktree -- modules themes
+          git clean -fd -- modules themes
           composer dump-autoload --no-interaction --no-scripts --optimize
 
       # §6.2: modules/ and themes/ are Composer output that happens to be tracked. A
