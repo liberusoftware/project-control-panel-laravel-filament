@@ -4,11 +4,11 @@ declare(strict_types=1);
 
 namespace Liberu\Foundation\AuditFilament\App\Resources\AuditLogResource\Pages;
 
-use Liberu\Foundation\AuditFilament\App\Resources\AuditLogResource;
-use Liberu\CRM\Core\Models\AuditLog;
 use Filament\Infolists\Components\TextEntry;
 use Filament\Resources\Pages\ViewRecord;
 use Filament\Schemas\Schema;
+use Liberu\CRM\Core\Models\AuditLog;
+use Liberu\Foundation\AuditFilament\App\Resources\AuditLogResource;
 
 class ViewAuditLog extends ViewRecord
 {
