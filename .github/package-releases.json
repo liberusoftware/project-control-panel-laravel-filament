@@ -207,6 +207,14 @@
     "source_tree": "f59f06e3838433ae311d7cfcfe0a29eebe4fc7e2",
     "version": "1.0.3"
   },
+  "liberusoftware/audit-filament": {
+    "path": "modules/audit-filament",
+    "reference": "e2f0657e70fd9f1584c039c7e4565ff7d60b5abb",
+    "repository": "https://github.com/liberusoftware/module-audit-filament",
+    "source_signature": "5ac2e5949ee61bf08cad45aa1a20ae6023bf69aa2f4f38de5addf10cd8ffcb21",
+    "source_tree": "3509eec88532e2e0e07e1fa3959b309ec2f2d082",
+    "version": "1.2.1"
+  },
   "liberusoftware/audit-livewire": {
     "path": "modules/audit-livewire",
     "reference": "05a0b50121d132180434524adb500dda5a5a09b6",
