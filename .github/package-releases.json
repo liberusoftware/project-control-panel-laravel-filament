@@ -161,11 +161,11 @@
   },
   "liberusoftware/application": {
     "path": "modules/application",
-    "reference": "4031feeda93b25d97f271578f29f31ae7beac35b",
+    "reference": "d82754c3ac270a53468b79463f44510c886404f9",
     "repository": "https://github.com/liberusoftware/module-application",
-    "source_signature": "edaf383924606e4b68df5f1b3daf10d4b3ebdf29c1dd6c639fd368f4d84682ca",
-    "source_tree": "fbd8d99cc3ac3f41f440f83751eea0314d69a2b8",
-    "version": "1.10.0"
+    "source_signature": "654d0a69a88e4b85b9e656871f8c5b614ce377d03d7f0a22af152a01ab46d9c8",
+    "source_tree": "1ee8d5a3fcde42b06bc9dd034799cf585811f4c8",
+    "version": "1.10.3"
   },
   "liberusoftware/application-api": {
     "path": "modules/application-api",
