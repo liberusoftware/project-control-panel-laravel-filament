@@ -71,7 +71,12 @@ jobs:
             ${{ runner.os }}-composer-
 
       - name: Install PHP dependencies
-        run: composer install --no-interaction --prefer-dist --optimize-autoloader
+        run: composer install --no-interaction --prefer-dist --no-progress --no-scripts
+
+      - name: Restore tracked module sources
+        run: |
+          git restore --worktree -- modules themes
+          composer dump-autoload --no-interaction --no-scripts --optimize
 
       # §6.2: modules/ and themes/ are Composer output that happens to be tracked. A
       # clean install must reproduce them byte for byte — a diff here means someone
