@@ -19,7 +19,7 @@
       "name": "application"
     }
   },
-  "version": "1.10.2",
+  "version": "1.10.3",
   "autoload-dev": {
     "psr-4": {
       "Liberu\\Foundation\\ApplicationCore\\Tests\\": "tests/"
