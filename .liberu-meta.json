@@ -1,6 +1,6 @@
 {
     "organization": "liberusoftware",
-    "repository": "control-panel-laravel",
+    "repository": "project-control-panel-laravel-filament",
     "genre": "control-panel",
     "scriptsRepository": "boilerplate-scripts",
     "components": {
@@ -19,7 +19,7 @@
     },
     "additionalPackages": {
         "liberusoftware/analytics-contracts": "analytics-contracts",
-        "liberusoftware/localization-contracts": "localization-contracts",
+        "liberusoftware/localization-contracts": "module-localization-contracts",
         "liberusoftware/composer-installer": "composer-installer",
         "liberusoftware/webhooks-api": "module-foundation-webhooks-api"
     }
