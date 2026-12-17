@@ -113,6 +113,8 @@ it('serves every parameterless control panel GET API endpoint with team scoping 
     foreach ($uris as $uri) {
         $requestUri = $uri.($queryStrings[$uri] ?? '');
 
+        auth()->forgetGuards();
+
         $this->getJson($requestUri)->assertUnauthorized();
 
         $this->actingAs($teamlessUser, 'sanctum')
