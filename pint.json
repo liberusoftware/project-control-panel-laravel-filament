@@ -7,5 +7,9 @@
       "anonymous_class": true,
       "named_class": true
     }
-  }
+  },
+  "exclude": [
+    "modules",
+    "themes"
+  ]
 }
