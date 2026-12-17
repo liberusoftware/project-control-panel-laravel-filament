@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 use Filament\Schemas\Schema;
 use Filament\Tables\Table;
+use Illuminate\Foundation\Testing\RefreshDatabase;
 use Liberu\ControlPanel\AccountsFilament\Resources\AccountResource\Pages\ListAccounts;
 use Liberu\Foundation\IdentityFilament\Resources\UserResource;
 use Liberu\Foundation\OrganizationsFilament\App\Resources\TeamMemberResource;
@@ -13,6 +14,8 @@ use Liberu\Foundation\OrganizationsFilament\Resources\TeamBackupResource;
 use Liberu\Foundation\OrganizationsFilament\Resources\TeamResource;
 use Liberu\Foundation\OrganizationsFilament\Resources\TeamSubscriptionResource;
 use Liberu\Foundation\RolesPermissionsFilament\Resources\RoleResource;
+
+uses(RefreshDatabase::class);
 
 it('builds forms, tables, and page maps for foundation Filament resources', function (): void {
     $livewire = new ListAccounts();

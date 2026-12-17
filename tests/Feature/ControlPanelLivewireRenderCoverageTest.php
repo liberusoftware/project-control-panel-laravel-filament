@@ -25,7 +25,9 @@ function discoverControlPanelLivewireProviders(): array
     $providers = [];
 
     foreach ($files as $file) {
-        if (str_contains($file, '-api/') || str_contains($file, '-filament/')) {
+        $moduleDirectory = basename(dirname($file, 2));
+
+        if (str_ends_with($moduleDirectory, '-api') || str_ends_with($moduleDirectory, '-filament')) {
             continue;
         }
 

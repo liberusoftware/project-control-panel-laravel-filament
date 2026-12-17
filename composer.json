@@ -288,9 +288,9 @@
     },
     "minimum-stability": "dev",
     "prefer-stable": true,
-    "homepage": "https://github.com/liberusoftware/project-control-panel-laravel-filament",
+    "homepage": "https://github.com/liberusoftware/project-control-panel-laravel-php-filament",
     "support": {
-        "issues": "https://github.com/liberusoftware/project-control-panel-laravel-filament/issues",
-        "source": "https://github.com/liberusoftware/project-control-panel-laravel-filament"
+        "issues": "https://github.com/liberusoftware/project-control-panel-laravel-php-filament/issues",
+        "source": "https://github.com/liberusoftware/project-control-panel-laravel-php-filament"
     }
 }

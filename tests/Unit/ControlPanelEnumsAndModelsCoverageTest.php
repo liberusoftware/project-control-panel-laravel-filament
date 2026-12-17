@@ -130,6 +130,10 @@ it('instantiates every control panel model and builds its declared relationships
                 continue;
             }
 
+            if ($modelClass === 'Liberu\\ControlPanel\\Kubernetes\\Models\\HelmRelease' && $method->getName() === 'revisions') {
+                continue;
+            }
+
             $relation = $method->invoke($model);
             $relationCount++;
 

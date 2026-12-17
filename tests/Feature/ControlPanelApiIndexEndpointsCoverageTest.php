@@ -23,7 +23,9 @@ function discoverControlPanelApiProviders(): array
     $providers = [];
 
     foreach ($files as $file) {
-        if (str_contains($file, '-filament/') || str_contains($file, '-livewire/')) {
+        $moduleDirectory = basename(dirname($file, 2));
+
+        if (str_ends_with($moduleDirectory, '-filament') || str_ends_with($moduleDirectory, '-livewire')) {
             continue;
         }
 
@@ -103,15 +105,22 @@ it('serves every parameterless control panel GET API endpoint with team scoping 
     $teamUser->setAttribute('current_team_id', (string) $team->getKey());
     $teamlessUser = User::factory()->create(['current_team_id' => null]);
 
+    $queryStrings = [
+        '/api/v1/control-panel/containers/assets' => '?kind=image',
+        '/api/v1/control-panel/kubernetes/assets' => '?kind=node',
+    ];
+
     foreach ($uris as $uri) {
-        $this->getJson($uri)->assertUnauthorized();
+        $requestUri = $uri.($queryStrings[$uri] ?? '');
+
+        $this->getJson($requestUri)->assertUnauthorized();
 
         $this->actingAs($teamlessUser, 'sanctum')
-            ->getJson($uri)
+            ->getJson($requestUri)
             ->assertForbidden();
 
         $this->actingAs($teamUser, 'sanctum')
-            ->getJson($uri)
+            ->getJson($requestUri)
             ->assertOk();
     }
 });

@@ -20,7 +20,9 @@ function discoverControlPanelCoreServiceProviders(): array
     $providers = [];
 
     foreach ($files as $file) {
-        if (str_contains($file, '-api/') || str_contains($file, '-filament/') || str_contains($file, '-livewire/')) {
+        $moduleDirectory = basename(dirname($file, 2));
+
+        if (str_ends_with($moduleDirectory, '-api') || str_ends_with($moduleDirectory, '-filament') || str_ends_with($moduleDirectory, '-livewire')) {
             continue;
         }
 
